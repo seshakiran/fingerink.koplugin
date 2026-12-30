@@ -1,3 +1,13 @@
+# Changelog
+
+<!-- plugin-release-a362a8d3fa6c593af292 -->
+## FingerInk 0.11.1
+
+The updater directs handwriting users to PageScribe. Dictionary pronunciation is now maintained in Dictionary Audio.
+
+[Release details](RELEASE_NOTES.md)
+<!-- /plugin-release-a362a8d3fa6c593af292 -->
+
 ## 0.11.1 — standalone update bridge
 
 - Point future handwriting updates to seshakiran/pagescribe.koplugin.

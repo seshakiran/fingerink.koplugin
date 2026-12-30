@@ -1,4 +1,10 @@
-[Current release notes and update guidance](RELEASE_NOTES.md)
+<!-- plugin-news -->
+## What’s new in FingerInk 0.11.1
+
+The updater directs handwriting users to PageScribe. Dictionary pronunciation is now maintained in Dictionary Audio.
+
+[Changelog](CHANGELOG.md) · [Release details](RELEASE_NOTES.md) · [Setup and update notes](RELEASE_NOTES.md)
+<!-- /plugin-news -->
 
 > **Dictionary Audio now has its own repository:** [seshakiran/dictionary-audio.koplugin](https://github.com/seshakiran/dictionary-audio.koplugin), with independent releases, updater and pack tools. It works alone or through PageScribe’s optional Audio shortcut. The audio sources below remain here for compatibility; new audio development takes place in the standalone repository.
 
