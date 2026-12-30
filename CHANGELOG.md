@@ -1,5 +1,23 @@
 # Changelog
 
+<!-- plugin-release-e97bfa5e118e4c450c40 -->
+## v0.11.1
+
+This is the earlier handwriting fork. Version 0.11.1 directs future handwriting updates to [PageScribe](https://github.com/seshakiran/pagescribe.koplugin). Dictionary pronunciation development now lives in [Dictionary Audio](https://github.com/seshakiran/dictionary-audio.koplugin).
+
+The retained handwriting features include the draggable launcher and toolbar, separate pen/marker colors, native finger selection alongside pen input, and notebook exports. The tray close control hides its options without removing the launcher.
+
+To move to PageScribe, fully exit KOReader and back up the existing plugin and saved notes. Replace the existing **fingerink.koplugin** code with the PageScribe package, preserving settings and book sidecars. Do not install a second competing handwriting folder. Install Dictionary Audio separately if desired. This repository is not the destination for newer PageScribe releases.
+
+## Original release record
+
+**Full Changelog**: https://github.com/seshakiran/fingerink.koplugin/compare/v0.11.0...v0.11.1
+
+Documentation and usage clarification only; release assets are unchanged.
+
+[Release details](https://github.com/seshakiran/fingerink.koplugin/releases/tag/v0.11.1)
+<!-- /plugin-release-e97bfa5e118e4c450c40 -->
+
 <!-- plugin-release-a362a8d3fa6c593af292 -->
 ## FingerInk 0.11.1
 
